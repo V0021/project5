@@ -1,0 +1,11 @@
+#0;are;1;t1.txt;1;#
+#4;evening;1;file2.txt;1;#
+#6;good;2;file1.txt;1;file2.txt;2;#
+#7;hi;1;file1.txt;1;#
+#7;hello;2;file1.txt;1;t1.txt;1;#
+#7;how;1;t1.txt;1;#
+#12;morning;1;file1.txt;1;#
+#24;you;1;t1.txt;1;#
+#26;2003;1;t2.txt;1;#
+#26;2004;1;t2.txt;1;#
+#26;2005;1;t2.txt;1;#
